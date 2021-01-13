@@ -96,6 +96,13 @@ Zookeeper -
 * -> Sends notification to kafka if topic is down or any changes are made 
 
 Kafka wont work without zookeeper, first start zookeeper then Kafka 
+
+https://www.confluent.io/blog/apache-kafka-spring-boot-application/
+@KafkaTemplate - autowired
+kafkaTemplate.send(TOPIC,message)
+
+@KafkaListener(topic="",groupId="group_Id")
+
   
 
  
