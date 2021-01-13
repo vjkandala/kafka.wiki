@@ -103,6 +103,10 @@ kafkaTemplate.send(TOPIC,message)
 
 @KafkaListener(topic="",groupId="group_Id")
 
+TechPrime
+https://github.com/TechPrimers/spring-boot-kafka-producer-example
+https://github.com/TechPrimers/spring-boot-kafka-consumer-example - check config where we can send Object
+
   
 
  
