@@ -1,4 +1,4 @@
-Apache Kafka
+Apache Kafka - https://www.youtube.com/watch?v=7kGA-Aa72qc&list=PLd8alL65M1GYULTFoqPE3eb_DpdNkgJlV&ab_channel=TrieTreeTechnologies
 * -> Mainly used for Transfering Data
 * -> Discovered by LinkedIn and developed using Java and Scalability
 * -> Universal Pipeline/Distributed Stream Platform
