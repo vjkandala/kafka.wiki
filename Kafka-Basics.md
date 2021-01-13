@@ -70,8 +70,9 @@ Producers and Message Key :
 
 * -> Producing write the data to topic 
 * -> Acknowledgement is provided when send to topic in the broker (acks)
-* -> if acks = 1 producer waits for acks from leader 
-* -> if(acks= all) -> acknowledge should come from leader and replicas
+* -> if acks = 0, there will data loss
+* -> if acks = 1(default) producer waits for acks from leader - Mininal Data loss
+* -> if(acks= all) -> acknowledge should come from leader and replicas - No Data Loss
 
 
 Consumer and Consumer Groups :
