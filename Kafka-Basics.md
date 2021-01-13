@@ -107,6 +107,9 @@ TechPrime
 https://github.com/TechPrimers/spring-boot-kafka-producer-example
 https://github.com/TechPrimers/spring-boot-kafka-consumer-example - check config where we can send Object
 
+Create A topic
+https://medium.com/@TimvanBaarsen/programmatically-create-kafka-topics-using-spring-kafka-8db5925ed2b1
+
   
 
  
